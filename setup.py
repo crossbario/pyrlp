@@ -7,7 +7,7 @@ from setuptools import (
 
 extras_require = {
     'test': [
-        "pytest==5.4.3",
+        "pytest==9.0.3",
         "tox>=2.9.1,<3",
         "hypothesis==5.19.0",
     ],
